@@ -1,0 +1,30 @@
+.login-card{
+        width: 100%;
+}
+
+.forgot-link {
+  color: #5865B5;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.signup-link {
+  color: #5865B5;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+.signin-btn{
+        background-color: #5865B5 !important;
+}
+.signin-btn:hover{
+        background-color: #46539F !important;
+}

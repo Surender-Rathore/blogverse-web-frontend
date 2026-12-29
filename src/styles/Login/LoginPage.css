@@ -1,0 +1,25 @@
+.login-page {
+  min-height: 100vh;
+  background-color: #F1F2F6;
+  padding: 40px;
+}
+
+.login-page .auth-card,
+.login-page .login-card {
+  width: 100%;
+  height: 100%;
+}
+
+/* Left panel content positioning */
+.login-page .auth-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-page .auth-header-section {
+  margin-bottom: 0;
+}
+
+.login-page .auth-card .card-body > .mb-0 {
+  margin-top: auto;
+}

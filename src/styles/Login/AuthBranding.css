@@ -1,0 +1,24 @@
+.auth-card.card {
+  background-color: #242942 !important;
+  color: #f8f8f8;
+  width: 100%;
+  height: 100%;
+}
+.auth-header-section {
+  margin-bottom: 0px;
+}
+.badge.branding-badge {
+  background-color: #e9ddfb !important;
+  color: #6941a5 !important;
+  font-weight: 600;
+  padding: 8px 12px;
+  margin-bottom: 20px;
+}
+.auth-footer-section{
+        margin-top: auto;
+}
+
+.auth-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
