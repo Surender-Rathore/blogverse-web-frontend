@@ -1,0 +1,46 @@
+.email-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background-color: #E9EAF8;
+  color: #5865B5;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0 auto 12px;
+}
+
+.check-email-page {
+  min-height: 100vh;
+  background-color: #F1F2F6;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+
+.check-email-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E9EAF0;
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(36, 41, 66, 0.06);
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.back-login-btn {
+  background-color: #5865B5 !important;
+  color: #FFFFFF !important;
+  border: none !important;
+}
+
+.back-login-btn:hover {
+  background-color: #46539F !important;
+}

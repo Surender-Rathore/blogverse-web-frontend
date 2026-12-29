@@ -1,0 +1,20 @@
+.register-card{
+        width: 100%;
+}
+
+.signup-btn{
+        background-color: #5865B5 !important;
+}
+.signup-btn:hover{
+        background-color: #46539F !important;
+}
+
+.signin-link:hover {
+  text-decoration: underline;
+}
+.signin-link {
+  color: #5865B5;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
